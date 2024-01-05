@@ -22,7 +22,7 @@ Forked from [Obelisk-Bot/Wilbur](https://github.com/woolleyj20/Obelisk-Bot/).
 ## Updating Cards
 
 To update cards after an AtO patch, you can either wait for me to update this repository or:
-1. Install _[Obeliskial Essentials](https://across-the-obelisk.thunderstore.io/package/meds/Obeliskial_Essentials/)_.
+1. Install _[Obeliskial Essentials](https://across-the-obelisk.thunderstore.io/package/meds/Obeliskial_Essentials/)_ (requires v1.2.0 or later).
 2. Run AtO.
 3. Press F2 to open DevTools.
 4. Click the _Tome of Knowledge Export_ button.
