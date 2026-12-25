@@ -30,8 +30,7 @@ To update cards after an AtO patch, you can either wait for me to update this re
 
 ## Support
 
-Open a github issue or ping @stiffmeds in the **#tome-of-knowledge** channel of the [official Across the Obelisk Discord](https://discord.gg/across-the-obelisk-679706811108163701).
+Open a github issue or ping @Kabbyyss in the **#tome-of-knowledge** channel of the [official Across the Obelisk Discord](https://discord.gg/across-the-obelisk-679706811108163701).
 
 ## Donations
-
-I make mods and tools because I love programming, not because I want to make money from it. If you really, really want to donate then my preferred non-profit organisations are [Greyhound Adoptions WA](https://greyhoundadoptionswa.com.au/donation/) ([paypal](https://www.paypal.com/donate?token=m8DwEGGEH0FFsS6PS-5p4MX9_5g8_ocMMrNFjaELN-xcG6Ok-KCFabu5xtB-57QBiOM7QLSuKVUepvL_)) or [Headache Australia](https://headacheaustralia.org.au/donate/).
+The original mod was made by StiffMeds, perpetuated by Binbin, and now kept updated by @Kabbyyss.
