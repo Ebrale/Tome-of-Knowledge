@@ -22,7 +22,7 @@ Forked from [Obelisk-Bot/Wilbur](https://github.com/woolleyj20/Obelisk-Bot/).
 ## Updating Cards
 
 To update cards after an AtO patch, you can either wait for me to update this repository or:
-1. Install _[Obeliskial Essentials](https://across-the-obelisk.thunderstore.io/package/meds/Obeliskial_Essentials/)_ (requires v1.2.0 or later).
+1. Install _[Obeliskial Essentials](https://across-the-obelisk.thunderstore.io/package/meds/Obeliskial_Essentials/)_ (requires v2.0.4 or later(Currently kept up to date by me as well)).
 2. Run AtO.
 3. Press F2 to open DevTools.
 4. Click the _Tome of Knowledge Export_ button.
@@ -33,4 +33,4 @@ To update cards after an AtO patch, you can either wait for me to update this re
 Open a github issue or ping @Kabbyyss in the **#tome-of-knowledge** channel of the [official Across the Obelisk Discord](https://discord.gg/across-the-obelisk-679706811108163701).
 
 ## Donations
-The original mod was made by StiffMeds, perpetuated by Binbin, and now kept updated by @Kabbyyss.
+The original mod was made by StiffMeds, perpetuated by Binbin, and now kept updated by @Kabbyyss. You can donate to Kabbyyss on its site at https://www.kabbyyss.dev/ or give 10 dollars to your local LGBT+ weirdo.

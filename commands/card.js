@@ -46,7 +46,7 @@ module.exports = {
             await interaction.reply({
                 embeds: [new EmbedBuilder().setTitle(name).setFooter({ text: IDtext })], files: attachments });
         } else {
-            await interaction.reply({ embeds: [new EmbedBuilder().setDescription('A card by this name could not be found :slight_frown:\nPlease ping @stiffmeds if you think this is an error.')], ephemeral: true });
+            await interaction.reply({ embeds: [new EmbedBuilder().setDescription('Oopsie woopsie, no card by that name in the Tome (｡•́︿•̀｡)\nIf you think it should be here, poke @kabbyyss so it can fix the issue.')], ephemeral: true });
 		}
 	},
 	async autocomplete(interaction) {

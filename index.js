@@ -61,10 +61,10 @@ client.on(Events.InteractionCreate, async interaction => {
 		catch (error) {
 			console.error(error);
 			if (interaction.replied || interaction.deferred) {
-				await interaction.followUp({ content: 'There was an error while executing this command! Please ping @stiffmeds and let them know what command you were trying to execute.', ephemeral: true });
+				await interaction.followUp({ content: 'Oopsie woopsie! (╯°□°)╯︵ ┻━┻ The Tome tripped over its own pages. Ping @kabbyyss and tell it what you were trying to do and it can patch this problem up.', ephemeral: true });
 			}
 			else {
-				await interaction.reply({ content: 'There was an error while executing this command! Please ping @stiffmeds and let them know what command you were trying to execute.', ephemeral: true });
+				await interaction.reply({ content: 'Oopsie woopsie! (╯°□°)╯︵ ┻━┻ The Tome tripped over its own pages. Ping @kabbyyss and tell it what you were trying to do and it can patch this problem up.', ephemeral: true });
 			}
 		}
 	};
